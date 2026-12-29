@@ -25,9 +25,7 @@ public FoodItem(int id, String name, double price) {
 
   
 
-    public void setPrice(double price) {
-        if (price > 0) this.price = price;
-    }
+    
 
     public String toString() {
         return id + " - " + name + " ($" + price + ")";
