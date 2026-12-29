@@ -20,7 +20,9 @@ public FoodItem(int id, String name, double price) {
         return id;
     }
     
-
+ public String getName() {
+        return name;
+    }
    
 
   
