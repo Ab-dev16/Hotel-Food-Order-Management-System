@@ -36,6 +36,16 @@ public double getPrice() {
  
   this.name = name.trim();
     }
+
+ public void setPrice(double price) {
+        if (!Double.isFinite(price) || price <= 0) {
+            throw new IllegalArgumentException(
+                    "Food price must be a valid positive number.");
+        }
+
+        this.price = price;
+    }
+
     
 
     public String toString() {
