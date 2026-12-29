@@ -16,7 +16,9 @@ public FoodItem(int id, String name, double price) {
         setPrice(price);
     }
 
-    
+     public int getId() {
+        return id;
+    }
     
 
    
