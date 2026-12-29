@@ -1,9 +1,5 @@
 
-package CS.COM;
-class FoodItem {
-    private int id;
-    private String name;
-    private double price;
+
 
     public FoodItem(int id, String name, double price) {
         this.id = id;
