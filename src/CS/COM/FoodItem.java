@@ -48,7 +48,4 @@ public double getPrice() {
 
     
 
-    public String toString() {
-        return id + " - " + name + " ($" + price + ")";
-    }
-}
+   
