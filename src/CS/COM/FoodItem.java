@@ -34,7 +34,8 @@ public double getPrice() {
                     "Food name cannot be empty.");
         }
  
-
+  this.name = name.trim();
+    }
     
 
     public String toString() {
