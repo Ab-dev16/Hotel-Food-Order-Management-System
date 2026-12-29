@@ -5,6 +5,11 @@ class FoodItem {
     private String name;
     private double price;
 
+public FoodItem(int id, String name, double price) {
+        if (id <= 0) {
+            throw new IllegalArgumentException(
+                    "Food ID must be greater than zero.");
+        }
 
 
     
