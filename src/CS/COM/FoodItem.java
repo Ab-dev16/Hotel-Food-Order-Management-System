@@ -1,3 +1,9 @@
+package CS.COM;
+
+class FoodItem {
+    private int id;
+    private String name;
+    private double price;
 
 
 
