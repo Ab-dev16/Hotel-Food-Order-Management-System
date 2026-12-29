@@ -1,0 +1,12 @@
+﻿*.class
+/build/
+/dist/
+/out/
+/nbproject/private/
+/nbproject/private.properties
+/.netbeans_automatic_build
+/.netbeans_update_resources
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
