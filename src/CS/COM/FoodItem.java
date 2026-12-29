@@ -24,6 +24,9 @@ public FoodItem(int id, String name, double price) {
         return name;
     }
    
+public double getPrice() {
+        return price;
+    }
 
   
 
