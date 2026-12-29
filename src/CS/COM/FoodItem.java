@@ -21,10 +21,7 @@ public FoodItem(int id, String name, double price) {
 
    
 
-    public void setName(String name) {
-        if (name != null && !name.isEmpty())
-            this.name = name;
-    }
+  
 
     public void setPrice(double price) {
         if (price > 0) this.price = price;
