@@ -46,6 +46,11 @@ public double getPrice() {
         this.price = price;
     }
 
-    
+    @Override
+    public String toString() {
+        return id + " - " + name + " ($" + price + ")";
+    }
+}
+
 
    
