@@ -11,6 +11,10 @@ public FoodItem(int id, String name, double price) {
                     "Food ID must be greater than zero.");
         }
 
+ this.id = id;
+        setName(name);
+        setPrice(price);
+    }
 
     
     
