@@ -28,7 +28,12 @@ public double getPrice() {
         return price;
     }
 
-  
+ public void setName(String name) {
+        if (name == null || name.trim().isEmpty()) {
+            throw new IllegalArgumentException(
+                    "Food name cannot be empty.");
+        }
+ 
 
     
 
