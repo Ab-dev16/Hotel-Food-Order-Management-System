@@ -7,11 +7,8 @@ class FoodItem {
 
 
 
-    public FoodItem(int id, String name, double price) {
-        this.id = id;
-        this.name = name;
-        setPrice(price);
-    }
+    
+    
 
     public int getId() { return id; }
     public String getName() { return name; }
